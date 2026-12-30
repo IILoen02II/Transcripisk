@@ -1,0 +1,6 @@
+faster-whisper==1.2.1
+numpy==2.6.0
+PyAudioWPatch==0.2.12.9
+PySide6_Essentials==6.12.1
+sherpa_onnx==2.0.4
+soxr==1.2.0

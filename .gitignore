@@ -1,0 +1,14 @@
+# Entorno y temporales
+.venv/
+__pycache__/
+*.pyc
+*.tmp
+
+# Privado: transcripciones y registro de cada equipo
+transcripciones/
+*.log
+
+# Editores y herramientas
+.claude/
+.idea/
+.vscode/
